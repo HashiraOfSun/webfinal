@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layout | Tam Tam Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grid-layout">
+    <header id="top-banner" class="grid-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html" aria-label="Go to home">Tam Tam <span>Food</span></a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="locations.html">Locations</a>
+          <a href="careers.html">Careers</a>
+          <a href="contact.html">Contact</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="layout.html">Layout</a>
+        </nav>
+      </div>
+    </header>
+
+    <aside class="grid-sidebar">
+      <div class="container">
+        <div class="card">
+          <h3>Today's Hours</h3>
+          <p class="text-muted">10:00–22:00</p>
+        </div>
+        <div class="card">
+          <h3>Promos</h3>
+          <ul class="text-muted">
+            <li>Student -10%</li>
+            <li>Happy Hour 16:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <main class="grid-main">
+      <div class="container">
+        <section class="section">
+          <h2 class="section-title">Grid Areas Demo</h2>
+          <p class="text-muted">This page uses a CSS Grid with named areas: header, sidebar, main, and footer. Resize the window to see how it adapts.</p>
+          <div class="menu-grid">
+            <article class="menu-item card">
+              <img src="assets/images/burger.png" alt="Burger">
+              <h3>Chef's Burger</h3>
+              <p class="text-muted">Smoky, juicy, and stacked high.</p>
+              <p><span class="price">2490 ₸</span></p>
+            </article>
+            <article class="menu-item card">
+              <img src="assets/images/fries.png" alt="Fries">
+              <h3>Truffle Fries</h3>
+              <p class="text-muted">Aromatic and crispy.</p>
+              <p><span class="price">1290 ₸</span></p>
+            </article>
+            <article class="menu-item card">
+              <img src="assets/images/drink.png" alt="Drink">
+              <h3>House Lemonade</h3>
+              <p class="text-muted">Freshly squeezed.</p>
+              <p><span class="price">690 ₸</span></p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="grid-footer">
+      <div class="container">
+        <p>&copy; 2025 Tam Tam Food. All rights reserved.</p>
+        <p>Group: SE-2413 — Team members: Asset Ziyabek, Nursultan Makhmutov, Tamir Burlibaev</p>
+      </div>
+    </footer>
+  </div>
+
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
